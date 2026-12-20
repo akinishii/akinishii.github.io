@@ -69,7 +69,7 @@ function footer() {
     var html = 
     `
     <footer class="container">
-        <p>© 2020-2025 NISHII, Akira. ALL Rights Reserved.</p>
+        <p>© 2020-2026 NISHII, Akira. ALL Rights Reserved.</p>
         <p><img src= "${domain}contact.png"> <a href=https://github.com/akinishii><img src="${domain}github-mark.png" alt="My github page" height="30"></a></p>
     </footer>
     `
